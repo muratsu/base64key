@@ -1,0 +1,15 @@
+{
+  "name": "base64key",
+  "version": "1.0.0",
+  "description": "Convert files to base64 encoding",
+  "main": "index.js",
+  "bin": {
+    "base64key": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["base64", "cli", "convert", "pem"],
+  "author": "",
+  "license": "MIT"
+}
